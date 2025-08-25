@@ -1,0 +1,99 @@
+body{
+  background-color: #e0e8ff;
+  font-family:'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.card{
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  max-width: 350px;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(0, 0, 0,0.1);
+}
+
+.card-header img{
+  width: 100%;
+  
+}
+
+.card-body{
+  padding: 24px;
+}
+
+h1{
+  margin: 16px 0;
+  color: #1f2f56;
+}
+
+p{
+  color: #6f7583;
+  font-size: 14px;
+  margin-bottom: 24px;
+  margin: 24px;
+}
+
+.plan-box{
+  background-color: #f7f9ff;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  margin-bottom: 25px;
+}
+
+.plan-icon{
+  font-size: 24px;
+  padding-right: 16px;
+}
+
+.plan-details{
+  flex-grow: 1;
+  text-align: left;
+}
+
+.plan-details span{
+  display: block;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.plan-box a{
+  color: #382ae1;
+  font-size: 14px;
+  text-decoration: underline;
+  font-weight: bold;
+}
+
+.btn-primary{
+  background-color: #382ae1;
+  color:white;
+  border: none;
+  width: 80%;
+  padding: 12px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 16px;
+}
+
+.btn-primary:hover{
+  background-color: #261dbb;
+}
+
+.btn-secondary{
+  background: none;
+  border: none;
+  color: #6b7280;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 25px;
+
+}
